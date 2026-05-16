@@ -1,0 +1,1 @@
+Each branch will be used to showcase a bug for the https://github.com/AJenbo/phpantom_lsp project.
